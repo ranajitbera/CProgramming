@@ -38,7 +38,7 @@ sNode *createLinkedList(int n)
 
   for (int i = 0; i < n; i++)
   {
-    temp = (sNode *)malloc(sizeof(sNode *));
+    temp = (sNode *)malloc(sizeof(sNode));
     if (temp == NULL)
     {
       printf("Memory allocation is failed.");
